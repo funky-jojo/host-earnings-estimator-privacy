@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Privacy Policy - Host Earnings Estimator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: -apple-system, "Segoe UI", system-ui, Roboto, Helvetica, Arial, sans-serif;
+      max-width: 720px;
+      margin: 32px auto;
+      padding: 0 16px;
+      color: #1a1a1a;
+      line-height: 1.6;
+    }
+    h1 { font-size: 22px; margin-bottom: 0; }
+    h2 { font-size: 16px; margin-top: 24px; }
+    p, li { font-size: 14px; }
+    code { background: #f3f3f0; padding: 1px 4px; border-radius: 3px; font-size: 13px; }
+    .meta { color: #666; font-size: 13px; margin: 4px 0 16px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for Host Earnings Estimator</h1>
+  <p class="meta">
+    Last updated: 2026-06-02<br>
+    Publisher: Awesome-Kite Consulting, Inc.<br>
+    Contact: chrome@awesomekite.com
+  </p>
+
+  <h2>Summary</h2>
+  <p>Host Earnings Estimator does not collect personal data, does not transmit data to any server controlled by the developer, and does not make any third-party network calls. Everything the extension does runs locally in your browser.</p>
+
+  <h2>What the extension reads</h2>
+  <p>When you visit a listing page on airbnb.com, the extension passively observes the listing page's own pricing response (the JSON the page itself fetches when you change dates) so it can compute an estimated nightly earnings figure for the host. It does not initiate any new network requests of its own. It does not read your account information, payment data, or messages.</p>
+
+  <h2>What the extension stores</h2>
+  <p>The extension uses Chrome's built-in <code>chrome.storage.sync</code> to remember two user preferences between sessions:</p>
+  <ol>
+    <li>A default host fee percentage.</li>
+    <li>A small table of default cleaning cost estimates by bedroom count.</li>
+  </ol>
+  <p>These values are stored only in your own Chrome profile and, if you have Chrome sync enabled, are synchronized through your own Google account. They are not visible to the developer.</p>
+  <p>Per-listing adjustments made from the floating panel (a one-off fee or cleaning override on a specific listing) are kept in memory only and are discarded when you navigate away.</p>
+
+  <h2>What the extension does not do</h2>
+  <ul>
+    <li>It does not include analytics or telemetry of any kind.</li>
+    <li>It does not send data to the developer or to any third party.</li>
+    <li>It does not track browsing history.</li>
+    <li>It does not place advertising.</li>
+    <li>It does not sell or share any user data.</li>
+    <li>It does not modify or replay Airbnb network requests.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><code>storage</code>: used to persist your fee percentage and cleaning cost defaults across sessions.</li>
+    <li>Host permission for <code>https://*.airbnb.com/*</code>: required to read the listing page's own pricing response so the extension can compute the earnings estimate.</li>
+  </ul>
+  <p>These are the only permissions requested.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes in a future version, the updated text will be available at the same URL with a revised "Last updated" date.</p>
+
+  <h2>Contact</h2>
+  <p>For questions about this policy, contact chrome@awesomekite.com.</p>
+</body>
+</html>
