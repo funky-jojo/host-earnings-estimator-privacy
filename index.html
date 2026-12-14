@@ -39,14 +39,14 @@
   <ol>
     <li><strong>Preferences</strong> (<code>chrome.storage.sync</code>): your default host fee percentage, a small table of default cleaning costs by bedroom count, and the floating panel's position and collapsed/pinned state. If you have Chrome sync enabled, these are synchronized through your own Google account.</li>
     <li><strong>Host fee adjustment</strong> (<code>chrome.storage.session</code>): a fee percentage you set from the floating panel. It is cleared when you close the browser.</li>
-    <li><strong>Per-listing cleaning costs</strong> (<code>chrome.storage.local</code>): when you set a cleaning cost from the floating panel, the extension saves that amount together with the Airbnb listing number, so the same listing shows your value next time. Only listings where you set a cleaning cost are saved; no dates, prices, or other page content are stored. This data stays on your device and is removed when you uninstall the extension.</li>
+    <li><strong>Per-listing cleaning costs</strong> (<code>chrome.storage.local</code>): when the extension can't detect a listing's bedroom count and you set a cleaning cost from the floating panel, it saves that amount together with the Airbnb listing number, so the same listing shows your value next time. The saved value is deleted automatically once the bedroom count can be detected. No dates, prices, or other page content are stored. This data stays on your device and is removed when you uninstall the extension.</li>
   </ol>
 
   <h2>What the extension does not do</h2>
   <ul>
     <li>It does not include analytics or telemetry of any kind.</li>
     <li>It does not send data to the developer or to any third party.</li>
-    <li>It does not track browsing history. The only listings it remembers are those where you set a cleaning cost yourself.</li>
+    <li>It does not track browsing history. The only listings it remembers are those where you set a cleaning cost yourself because the bedroom count couldn't be detected.</li>
     <li>It does not place advertising.</li>
     <li>It does not sell or share any user data.</li>
     <li>It does not modify or replay Airbnb network requests.</li>
